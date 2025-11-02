@@ -1,0 +1,26 @@
+---
+const { title = 'Astro Site' } = Astro.props;
+const year = new Date().getFullYear();
+import '../styles/global.css';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+  </head>
+  <body class="min-h-screen">
+    <header class="bg-white shadow">
+      <div class="max-w-4xl mx-auto p-4">
+        <a href="/" class="text-xl font-semibold">Astro Site</a>
+      </div>
+    </header>
+    <main class="max-w-4xl mx-auto p-6">
+      <slot />
+    </main>
+    <footer class="max-w-4xl mx-auto p-4 text-sm text-gray-500">
+      © {year} Astro Site hey!
+    </footer>
+  </body>
+</html>
